@@ -52,7 +52,7 @@ class Pedido
 
     private function adicionarComissao(): float
     {
-        // A comissão é calculada pelo vendedor
+   
         return $this->valorTotal * ($this->vendedor->getComissao() / 100);
     }
 

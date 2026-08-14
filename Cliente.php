@@ -32,14 +32,24 @@ class Cliente extends Pessoa
         $this->preferencias = $preferencias;
     }
 
-  public function getDataCadastro(): Data
+    public function getDataCadastro(): Data
     {
         return $this->dataCadastro;
+    }
+
+    public function setDataCadastro(Data $dataCadastro): void
+    {
+        $this->dataCadastro = $dataCadastro;
     }
 
     public function getPreferencias(): string
     {
         return $this->preferencias;
+    }
+
+    public function setPreferencias(string $preferencias): void
+    {
+        $this->preferencias = $preferencias;
     }
 
     public function setPreferencias(string $preferencias): void

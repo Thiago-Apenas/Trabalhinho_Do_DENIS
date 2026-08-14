@@ -1,6 +1,7 @@
 <?php
 
 require_once "Pessoa.php";
+require_once "Data.php"
 
 class Vendedor extends Pessoa
 {
@@ -40,8 +41,16 @@ class Vendedor extends Pessoa
         return $this->salario;
     }
 
+    public function setSalario(float $salario): void{
+        $this->salario = $salario;
+    }
+
     public function getComissao(): float{
         return $this->comissao;
+    }
+
+    public function setComissao(float $comissao): void{
+        $this->comissao = $comissao;
     }
 
 

@@ -22,7 +22,7 @@ class Pessoa
         $this->nome = $nome;
         $this->cpf = $cpf;
         $this->sexo = $sexo;
-        $this->dataNascimento = new Data ($dia, $mes, $ano);
+        $this->dataNascimento = new Data($dia, $mes, $ano);
     }
 
     

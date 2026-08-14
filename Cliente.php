@@ -52,11 +52,6 @@ class Cliente extends Pessoa
         $this->preferencias = $preferencias;
     }
 
-    public function setPreferencias(string $preferencias): void
-    {
-        $this->preferencias = $preferencias;
-    }
-
     public function imprimir(): void
     {
         parent::imprimir();

@@ -1,7 +1,7 @@
 <?php
 
 require_once "Pessoa.php";
-require_once "Data.php"
+require_once "Data.php";
 
 class Vendedor extends Pessoa
 {
@@ -18,19 +18,14 @@ class Vendedor extends Pessoa
     )
 
     {
-        $partesData = explode('/', $data->toString());
-        $dia = (int) $partesData[0];
-        $mes = (int) $partesData[1];
-        $ano = (int) $partesData[2];
-
 
         parent::__construct(
             $nome,
             $cpf,
             $sexo,
-            $dia,
-            $mes,
-            $ano
+            $data->getDia(),
+            $data->getMes(),
+            $data->getAno()
         );
 
         $this->salario = $salario;

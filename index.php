@@ -11,7 +11,7 @@ $produto1 = new Produto(1, "Mouse", 50.00);
 $produto2 = new Produto(2, "Teclado", 120.00);
 
 $cliente = new Cliente(
-    "João",
+    "Leonardo",
     "123.456.789-00",
     "M",
     10,
@@ -20,7 +20,7 @@ $cliente = new Cliente(
 );
 
 $vendedor = new Vendedor(
-    "Carlos",
+    "Samuel",
     "987.654.321-00",
     "M",
     new Data(10, 8, 2026),
